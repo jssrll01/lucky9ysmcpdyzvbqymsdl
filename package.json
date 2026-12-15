@@ -1,0 +1,16 @@
+{
+  "name": "lucky9ysmcpdyzvbqymsdl",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build && node scripts/stamp.mjs", "preview": "vite preview", "test": "node scripts/selftest.mjs", "deploy": "npm run build && npx wrangler deploy" },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.0",
+    "@fontsource/playfair-display": "^5.1.0",
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^5.4.11" }
+}

@@ -1,0 +1,17 @@
+a.btn{text-decoration:none}
+.table{flex-direction:column;min-height:420px}
+.hand{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--g1);min-height:calc(var(--cw)*1.4)}
+.hand.small{--cw:48px;justify-content:flex-start}
+.banner{font:700 1.25rem var(--serif);min-height:2rem}
+.actions{display:flex;gap:var(--g1)}.actions .btn,.grow{flex:1}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--g1)}.grid.two{grid-template-columns:1fr 1fr}
+.grid .btn{padding:0}
+.panel{display:grid;gap:var(--g1);background:var(--s1);border:1px solid var(--line);border-radius:var(--r2);padding:var(--g2)}
+.input{display:block;width:100%;min-height:48px;padding:12px;background:var(--s1);color:var(--text);border:1px solid var(--line);border-radius:var(--r1);font:inherit}
+progress{width:100%;height:6px;accent-color:var(--gold)}
+[data-back=gold] .back{background:repeating-linear-gradient(0deg,#8d7130 0 4px,#b8994c 4px 8px)}
+[data-back=noir] .back{background:radial-gradient(#d4af5a 1px,#141514 2px) 0 0/10px 10px}
+[data-motion=reduced] .card{animation-name:in}
+[data-motion=off] *{animation-duration:.01ms!important;transition:none!important}
+[data-compact=true] .page{gap:12px}
+[data-left=true] .actions{flex-direction:row-reverse}
